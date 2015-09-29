@@ -49,12 +49,12 @@ It contains all of the classes necessary to create an applet and the classes an 
 
 ###  Some methods of this class are:
       
-Static double abs (double a)
-Static float abs(float a)
-Static int abs(int a)
-Static long abs(long a)
-Static double acos (double a)
-Static double asin (double a)
+>Static double abs (double a)
+>Static float abs(float a)
+>Static int abs(int a)
+>Static long abs(long a)
+>Static double acos (double a)
+>Static double asin (double a)
 Static double atan (double a)
 Static double atan2 (double y , double x)
 Static double cbrt (double a)

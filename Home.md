@@ -85,4 +85,4 @@ The garbage collector is a program which runs on the Java virtual Machine which 
 
 The garbage collector looks for objects which are not being used anymore and get rid of them, freeing up the memory so other new objects can use that piece of memory.
 
-Automatic memory schema like garbage collection makes it so that programmer does not have to worry so much about memory management issues, so he or she can focus more on developing the application they need to d
+Automatic memory schema like garbage collection makes it so that programmer does not have to worry so much about memory management issues, so he or she can focus more on developing the application they need to development.

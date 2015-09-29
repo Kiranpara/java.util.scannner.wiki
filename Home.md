@@ -47,7 +47,7 @@ It contains all of the classes necessary to create an applet and the classes an 
 
 ## Class Methods:
 
-  ###  Some methods of this class are:
+  ###Some methods of this class are:
       
   *Static double abs (double a).
   *Static float abs(float a).
